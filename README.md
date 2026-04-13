@@ -12,5 +12,5 @@
 
 
 ### 📚 Обучение
-|<img height="550" src="media/diploma_ru.jpg"/>|<img height="550" src="media/Letter.png"/>|
+|<img height="550" src="media/diploma_ru.png"/>|<img height="550" src="media/Letter.png"/>|
 
